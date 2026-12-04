@@ -11,9 +11,11 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@400;500;600&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="data.js" defer></script>
+  <script src="background.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
+  <canvas id="material-flow-background" aria-hidden="true"></canvas>
   <header class="topbar">
     <a class="brand" href="#" aria-label="CREMA Studio home">
       <span class="brand-mark" aria-hidden="true">C</span>
@@ -24,7 +26,10 @@
       <button class="nav-link" data-view="textures" data-i18n="navTextures">کتابخانهٔ بافت</button>
       <button class="nav-link" data-view="favorites" data-i18n="navFavorites">علاقه‌مندی‌ها <span id="favorite-count" class="count">۰</span></button>
     </nav>
-    <button id="language-toggle" class="language-toggle" type="button" aria-label="Switch language">EN <span>↗</span></button>
+    <div class="topbar-controls">
+      <button id="language-toggle" class="language-toggle" type="button" aria-label="Switch language">EN <span>↗</span></button>
+      <button id="background-motion-toggle" class="motion-toggle" type="button" aria-pressed="false" aria-label="توقف پس‌زمینهٔ متحرک" title="توقف پس‌زمینهٔ متحرک"><span aria-hidden="true">Ⅱ</span></button>
+    </div>
   </header>
 
   <main>
