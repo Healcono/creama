@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2eb">
+  <meta name="description" content="بوتیک رنگ و بافت؛ مجموعه‌ای از متریال‌ها، پالت‌های رنگ و الهام طراحی.">
+  <title>CREMA Studio — بوتیک رنگ و بافت</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@400;500;600&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="CREMA Studio home">
+      <span class="brand-mark" aria-hidden="true">C</span>
+      <span><strong data-i18n="brand">CREMA</strong><small data-i18n="brandSub">بوتیک رنگ و بافت</small></span>
+    </a>
+    <nav class="main-nav" aria-label="ناوبری اصلی">
+      <button class="nav-link active" data-view="collections" data-i18n="navCollections">کالکشن‌ها</button>
+      <button class="nav-link" data-view="textures" data-i18n="navTextures">کتابخانهٔ بافت</button>
+      <button class="nav-link" data-view="favorites" data-i18n="navFavorites">علاقه‌مندی‌ها <span id="favorite-count" class="count">۰</span></button>
+    </nav>
+    <button id="language-toggle" class="language-toggle" type="button" aria-label="Switch language">EN <span>↗</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="eyebrow">استودیوی رنگ و متریال</span></p>
+        <h1 data-i18n="heroTitle">رنگ را لمس کنید.<br><em>بافت را کشف کنید.</em></h1>
+        <p class="hero-description" data-i18n="heroDescription">مجموعه‌ای گزیده از رنگ‌ها و سطوح الهام‌بخش؛ برای پروژه‌هایی که شایستهٔ هویتی ماندگارند.</p>
+        <a href="#collection-area" class="text-link"><span data-i18n="explore">کاوش در مجموعه</span><span aria-hidden="true">←</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-sun"></div>
+        <div class="hero-plinth"></div>
+        <div class="hero-cup cup-art cup-hero">
+          <div class="cup-handle"></div><div class="cup-body texture-surface texture-persian"><span class="cup-glaze"></span><span class="cup-rim"></span><span class="cup-detail-mark"></span></div>
+          <div class="cup-foot"></div>
+        </div>
+        <span class="hero-caption">STUDY No. 08 <i>—</i> PERSIAN BLUE</span>
+      </div>
+      <div class="hero-index"><span>01</span><span class="index-rule"></span><span>04</span></div>
+    </section>
+
+    <section id="collection-area" class="browse-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="curated">منتخب استودیو</span></p>
+          <h2 id="view-title" data-i18n="collectionTitle">مجموعه‌های رنگ و بافت</h2>
+        </div>
+        <p id="result-count" class="result-count"></p>
+      </div>
+      <div class="toolbar">
+        <label class="search-box">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="search-input" type="search" data-i18n-placeholder="search" placeholder="جست‌وجوی رنگ، متریال یا حال‌وهوا..." autocomplete="off">
+          <kbd>Ctrl K</kbd>
+        </label>
+        <div class="filter-group">
+          <label><span class="sr-only" data-i18n="filterColor">خانوادهٔ رنگ</span><select id="color-filter" aria-label="Color family"><option value="" data-i18n="allColors">همهٔ رنگ‌ها</option></select></label>
+          <label><span class="sr-only" data-i18n="filterMaterial">متریال</span><select id="material-filter" aria-label="Material"><option value="" data-i18n="allMaterials">همهٔ متریال‌ها</option></select></label>
+          <label><span class="sr-only" data-i18n="filterMood">حال‌وهوا</span><select id="mood-filter" aria-label="Mood"><option value="" data-i18n="allMoods">همهٔ حال‌وهواها</option></select></label>
+          <label><span class="sr-only" data-i18n="filterApplication">کاربرد</span><select id="application-filter" aria-label="Application"><option value="" data-i18n="allApplications">همهٔ کاربردها</option></select></label>
+          <label><span class="sr-only" data-i18n="sort">مرتب‌سازی</span><select id="sort-select" aria-label="Sort collections">
+            <option value="recent" data-i18n="sortRecent">تازه‌ترین</option><option value="popular" data-i18n="sortPopular">محبوب‌ترین</option><option value="alphabetical" data-i18n="sortAlphabetical">الفبایی</option>
+          </select></label>
+        </div>
+      </div>
+      <div id="style-filters" class="style-filters" aria-label="Style filters"></div>
+      <div id="active-filter-note" class="active-filter-note" hidden></div>
+      <div id="collection-grid" class="collection-grid" aria-live="polite"></div>
+      <div id="empty-state" class="empty-state" hidden><span>✳</span><h3 data-i18n="emptyTitle">چیزی پیدا نشد</h3><p data-i18n="emptyText">عبارت جست‌وجو یا فیلترها را تغییر دهید.</p><button id="clear-filters" class="outline-button" data-i18n="clearFilters">پاک‌کردن فیلترها</button></div>
+    </section>
+
+    <section class="closing-note">
+      <span class="closing-ornament" aria-hidden="true">✳</span>
+      <p data-i18n="closing">هر سطح، داستانی دارد. داستان بعدی را شما بسازید.</p>
+      <span class="closing-mark">CREMA · 2026</span>
+    </section>
+  </main>
+  <footer class="footer"><span data-i18n="footer">طراحی‌شده برای نگاه‌های کنجکاو.</span><span class="footer-credit" data-i18n="credit">طراح و توسعه‌دهنده: HEALCONO</span><span>COLOR · MATERIAL · FORM</span></footer>
+
+  <dialog id="detail-dialog" class="detail-dialog" aria-label="Collection details">
+    <button class="dialog-close" type="button" aria-label="Close dialog">×</button>
+    <div id="detail-content"></div>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
