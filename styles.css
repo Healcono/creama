@@ -380,3 +380,16 @@ html[lang="fa"] .detail-subtitle { font-style:normal; }
 .cup-stage-charcoal-glass .cup-detail-mark:before,.cup-stage-charcoal-glass .cup-detail-mark:after { background:rgba(232,212,168,.8); }
 .cup-stage-charcoal-glass .cup-foot { border-bottom-color:rgba(54,139,255,.72); }
 .texture-card-art.texture-charcoal-glass:after,.texture-detail-art.texture-charcoal-glass:after { content:""; position:absolute; z-index:0; inset:23% -10%; border:1px solid rgba(232,212,168,.45); border-left-color:rgba(54,139,255,.72); border-right-color:rgba(242,166,90,.62); border-radius:50%; transform:rotate(-22deg); box-shadow:0 0 14px rgba(54,139,255,.25),inset 0 0 12px rgba(242,166,90,.12); pointer-events:none; }
+
+/* Healcono hub link and contact channels */
+.hc-back{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border:1px solid color-mix(in srgb,currentColor 35%,transparent);border-radius:999px;font-size:14px;font-weight:500;color:inherit;text-decoration:none;white-space:nowrap}
+.hc-back:hover{background:color-mix(in srgb,currentColor 10%,transparent)}
+.hc-back:focus-visible,.hc-links a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.hc-bar{direction:rtl;padding:6px 16px}
+@media print{.hc-back,.hc-bar{display:none!important}}
+.hc-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.hc-links a{width:40px;height:40px;display:inline-grid;place-items:center;border:1px solid color-mix(in srgb,currentColor 30%,transparent);border-radius:50%;color:inherit;text-decoration:none}
+.hc-links a:hover{background:color-mix(in srgb,currentColor 10%,transparent)}
+.hc-links svg{width:20px;height:20px}
+.hc-bar,.hc-contact{position:relative;z-index:1}
+.hc-contact{padding:18px 16px;color:var(--ink)}
