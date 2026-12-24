@@ -1,3 +1,5 @@
+@font-face { font-family: 'Vazirmatn'; src: url('fonts/vazirmatn.woff2') format('woff2'); font-weight: 100 900; font-style: normal; font-display: swap; }
+:where(button, input, textarea, select, kbd, code, pre) { font-family: inherit; }
 :root {
   color-scheme: light;
   --paper: #f5f2eb;
@@ -7,11 +9,11 @@
   --muted: #777972;
   --gold: #a98955;
   --line: rgba(32,43,48,.15);
-  --font-ui: "DM Sans", Arial, sans-serif;
-  --font-latin: "DM Sans", Arial, sans-serif;
-  --font-display: "Playfair Display", Georgia, serif;
-  --font-brand: "Cormorant Garamond", Georgia, serif;
-  --font-mono: "JetBrains Mono", Consolas, monospace;
+  --font-ui: var(--font-persian);
+  --font-latin: var(--font-persian);
+  --font-display: var(--font-persian);
+  --font-brand: var(--font-persian);
+  --font-mono: var(--font-persian);
   --font-persian: "Vazirmatn", Tahoma, sans-serif;
   --serif: var(--font-display);
 }
