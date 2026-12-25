@@ -224,6 +224,8 @@ h1,h2,h3,p { margin-top:0; }
 .closing-note p { margin:10px 0 15px; font-family:var(--font-display); font-size:clamp(22px,3vw,34px); }
 .closing-mark { font:8px var(--font-latin); color:#89877d; letter-spacing:.17em; }
 .footer { min-height:64px; padding:15px clamp(22px,6.2vw,102px); display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px 24px; color:#82837c; font-size:9px; }
+.rights { position:relative; z-index:1; margin:0; padding:0 clamp(22px,6.2vw,102px) 22px; color:#6d6e67; font-size:12px; line-height:2; }
+.rights a { color:inherit; font-weight:700; text-decoration:none; }
 .footer-credit { direction:inherit; }
 .footer span:last-child { direction:ltr; font:8px var(--font-latin); letter-spacing:.15em; }
 .detail-dialog { width:min(930px,calc(100% - 28px)); max-width:930px; max-height:min(92vh,950px); padding:0; border:0; background:#faf9f5; color:var(--ink); box-shadow:0 25px 100px rgba(18,30,31,.32); overflow:auto; }
